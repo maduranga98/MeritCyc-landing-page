@@ -25,11 +25,11 @@ const STATIC_POSTS: PostSummary[] = [
   },
   {
     slug: 'merit-cycle-best-practices',
-    title: 'How to Run a Merit Cycle in 2026: Step-by-Step Best Practices',
-    description: 'A practical guide to running a merit cycle from setup to employee communication. Covers criteria design, budget simulation, criteria lock, and increment stories.',
+    title: 'Merit Cycle Best Practices for 2026: 7 Steps to Fair, On-Budget Raises',
+    description: 'Merit cycle best practices from setup to employee communication. Covers criteria design, budget simulation, criteria lock, and increment stories.',
     date: '2026-05-06',
     readTime: '14 min read',
-    keywords: ['merit cycle best practices', 'merit cycle software', 'how to run a merit cycle', 'compensation cycle management'],
+    keywords: ['merit cycle best practices', 'merit cycle process', 'compensation cycle management'],
   },
   {
     slug: 'compensation-budget-simulation',
