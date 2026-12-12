@@ -3,14 +3,14 @@ import Link from 'next/link';
 import BlogPostLayout from '@/components/BlogPostLayout';
 
 export const metadata: Metadata = {
-  title: "Merit Cycle Best Practices for 2026: Step-by-Step Guide",
+  title: "Merit Cycle Best Practices for 2026: 7 Steps to Fair Raises",
   description:
     "Merit cycle best practices from setup to employee communication: criteria design, budget simulation, criteria lock and increment stories.",
-  keywords: ['merit cycle best practices', 'merit cycle software', 'how to run a merit cycle', 'compensation cycle management'],
+  keywords: ['merit cycle best practices', 'merit cycle process', 'compensation cycle management'],
   alternates: { canonical: '/blog/merit-cycle-best-practices' },
   openGraph: {
-    title: 'How to Run a Merit Cycle in 2026: Step-by-Step Best Practices',
-    description: 'A practical guide to running a merit cycle from setup to employee communication.',
+    title: 'Merit Cycle Best Practices for 2026: 7 Steps to Fair, On-Budget Raises',
+    description: 'Merit cycle best practices from setup to employee communication: criteria design, budget simulation, criteria lock and increment stories.',
     type: 'article',
     url: 'https://meritcyc.com/blog/merit-cycle-best-practices',
     images: ['https://meritcyc.com/og-image.png'],
@@ -20,24 +20,25 @@ export const metadata: Metadata = {
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'How to Run a Merit Cycle in 2026: Step-by-Step Best Practices',
-  description: 'A practical guide to running a merit cycle from setup to employee communication.',
+  headline: 'Merit Cycle Best Practices for 2026: 7 Steps to Fair, On-Budget Raises',
+  description: 'Merit cycle best practices from setup to employee communication: criteria design, budget simulation, criteria lock and increment stories.',
   datePublished: '2026-05-06',
   author: { '@type': 'Organization', name: 'MeritCyc' },
   publisher: { '@type': 'Organization', name: 'Lumora Ventures PVT LTD', logo: { '@type': 'ImageObject', url: 'https://meritcyc.com/meritcyclogo.png' } },
   image: 'https://meritcyc.com/og-image.png',
   mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://meritcyc.com/blog/merit-cycle-best-practices' },
-  dateModified: '2026-05-16',
+  dateModified: '2026-12-12',
 };
 
 export default function Post() {
   return (
     <BlogPostLayout
-      title="How to Run a Merit Cycle in 2026: Step-by-Step Best Practices"
+      title="Merit Cycle Best Practices for 2026: 7 Steps to Fair, On-Budget Raises"
       date="2026-05-06"
       readTime="14 min read"
       jsonLd={jsonLd}
       relatedPosts={[
+        { title: 'How to Run a Merit Cycle: Step-by-Step Guide for HR', href: '/blog/how-to-run-a-merit-cycle' },
         { title: 'What Is Salary Increment Management Software?', href: '/blog/salary-increment-management-software' },
         { title: "The CFO's Guide to Compensation Budget Planning", href: '/blog/cfo-guide-merit-cycles' },
         { title: 'Compensation Budget Simulation: How to Model Merit Cycle Costs', href: '/blog/compensation-budget-simulation' },
